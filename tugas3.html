@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score Check</title>
+</head>
+<body>
+  <h2>Exam Result</h2>
+  <p id="output"></p>
+
+  <script>
+    let score = 80; 
+    let result = "";
+
+    if (score >= 75) {
+      result = "Pass";
+    } else {
+      result = "Fail";
+    }
+
+    document.getElementById("output").innerHTML =
+      "Score: " + score + "<br>" +
+      "Result: " + result;
+  </script>
+</body>
+</html>
